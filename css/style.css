@@ -27,8 +27,35 @@ a{color:inherit}img{max-width:100%;display:block}
 .lang button.on{background:var(--br);color:#fff}
 .burger{display:none}
 /* hero */
-.hero{padding:48px 0 56px}.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.hero p{max-width:46ch;font-size:1.05rem}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero{padding:48px 0 56px;background:#0B0907;color:#F7F0E4;position:relative;overflow:hidden}.hero .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.hero p{max-width:46ch;font-size:1.05rem;color:#e9dcc3}.hero h1{color:#F7F0E4}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero .btn{background:#C99B52;border-color:#C99B52;color:#1a1108}.hero .btn.ghost{background:transparent;color:#F7F0E4;border-color:#C99B52}
+.hero .txt{opacity:.62;transition:opacity 1.2s ease .3s}.hero.lit .txt{opacity:1}
+.stage{position:relative;display:flex;flex-direction:column;align-items:center}
+.stage::before{content:"";position:absolute;left:50%;top:38%;width:130%;aspect-ratio:1;margin:-65% 0 0 -65%;background:radial-gradient(circle,rgba(201,140,52,.42),rgba(123,53,45,.18) 40%,rgba(11,9,7,0) 68%);opacity:0;transition:opacity 1.4s ease;pointer-events:none}
+.hero.lit .stage::before{opacity:1}
+.hd-btn{background:none;border:0;padding:8px;cursor:pointer;width:100%;max-width:380px;min-width:44px;min-height:44px;border-radius:12px;position:relative;-webkit-tap-highlight-color:transparent}
+.hd-btn:focus-visible,.hd-out:focus-visible{outline:3px solid #C99B52;outline-offset:3px}
+.hd-svg{overflow:visible}
+.hd-hint{margin-top:6px;color:#e6c98f;font-size:.95rem;transition:opacity .4s}.hero.lit .hd-hint{opacity:0;visibility:hidden}
+.hd-out{margin-top:6px;min-height:44px;padding:0 14px;background:none;border:0;color:#cdb68a;font:inherit;font-size:.85rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px;opacity:0;visibility:hidden;transition:opacity .6s}.hero.lit .hd-out{opacity:.85;visibility:visible}
+.hd-hint,.hd-out{position:absolute;bottom:0;margin:0}.stage{padding-bottom:44px}.hd-hint{line-height:44px}
+.h-ring{transform-box:fill-box;transform-origin:center;animation:hr 2.4s ease-out infinite}.hero.lit .h-ring{opacity:0;animation:none}
+@keyframes hr{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+.h-fw{transform-box:fill-box;transform-origin:50% 100%;transform:scale(.05);opacity:0;transition:transform .4s ease-in,opacity .4s}
+.hero.lit .h-fw{transform:scale(1);opacity:1;transition:transform .8s ease-out,opacity .5s ease-out}
+.h-f1,.h-f2,.h-f3{transform-box:fill-box;transform-origin:50% 100%}
+.hero.lit .h-f1{animation:f1 2.3s ease-in-out infinite}.hero.lit .h-f2{animation:f2 1.7s ease-in-out infinite}.hero.lit .h-f3{animation:f3 1.3s ease-in-out infinite}
+@keyframes f1{0%,100%{transform:scale(1,1) skewX(0)}25%{transform:scale(.96,1.05) skewX(-2.5deg)}55%{transform:scale(1.03,.96) skewX(2deg)}80%{transform:scale(.98,1.03) skewX(-1deg)}}
+@keyframes f2{0%,100%{transform:scale(1,1)}30%{transform:scale(.94,1.07) translateX(-1px)}65%{transform:scale(1.04,.95) translateX(1px)}}
+@keyframes f3{0%,100%{transform:scale(1,1);opacity:1}40%{transform:scale(.92,1.08);opacity:.9}70%{transform:scale(1.05,.95)}}
+.h-glow,.h-refl{opacity:0;transition:opacity 1s ease}.h-glow{transform-box:fill-box;transform-origin:center}
+.hero.lit .h-glow{opacity:1;animation:gl 3.4s ease-in-out infinite}.hero.lit .h-refl{opacity:1}
+.h-tip{fill:#3a2a1c}.hero.lit .h-tip{fill:#ff9a2e}
+.h-rim{opacity:0;transition:opacity 1s}.hero.lit .h-rim{opacity:.55}
+.h-e{opacity:0;transform-box:fill-box}.hero.lit .e1{animation:em 4.2s ease-out infinite}.hero.lit .e2{animation:em 5.1s ease-out 1.4s infinite}.hero.lit .e3{animation:em 3.8s ease-out 2.6s infinite}
+@keyframes em{0%{transform:translate(0,0);opacity:0}15%{opacity:.8}100%{transform:translate(6px,-90px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.hero .h-fw{transform:scale(1);opacity:1;transition:none}.hero .h-glow,.hero .h-refl{opacity:1;transition:none}.hero .h-rim{opacity:.55}.hero .h-tip{fill:#ff9a2e}.hero .stage::before{opacity:1;transition:none}.hero .txt{opacity:1;transition:none}.hero .h-f1,.hero .h-f2,.hero .h-f3,.hero .h-glow,.hero .h-ring,.hero .h-e{animation:none}.hero .h-ring,.hero .hd-hint,.hero .hd-out{display:none}}
 .diya{width:100%;max-width:380px;margin:auto;display:block}
 .flame{transform-box:fill-box;transform-origin:50% 100%;animation:fl 2.8s ease-in-out infinite}
 .glow{animation:gl 3.4s ease-in-out infinite;transform-origin:150px 120px}
