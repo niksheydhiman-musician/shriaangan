@@ -1,12 +1,5 @@
 // Edit this file to change products, categories and deities. Prices are DEMO values (INR).
 window.CONFIG={whatsapp:'',instagram:'',facebook:'',newsletterUrl:'',freeShipAbove:999,shipFee:80};
-// Angles and tilt are in degrees; use the same speed to keep items evenly spaced.
-window.HERO_ORBIT=[
- {src:'assets/img/hero/orbit-peacock-poshak.webp',alt:'orbit_poshak',angle:0,scale:1,speed:1,tilt:-4,glow:.35,link:'#/shop?cat=clothing'},
- {src:'assets/img/hero/orbit-mukut.webp',alt:'orbit_mukut',angle:90,scale:.9,speed:1,tilt:3,glow:.8,link:'#/shop?cat=shringar'},
- {src:'assets/img/hero/orbit-haar.webp',alt:'orbit_haar',angle:180,scale:.95,speed:1,tilt:-3,glow:.85,link:'#/shop?cat=shringar'},
- {src:'assets/img/hero/orbit-kundal.webp',alt:'orbit_kundal',angle:270,scale:1.1,speed:1,tilt:4,glow:1,link:'#/shop?cat=shringar',hideMobile:true}
-];
 window.CATS=[
 {id:'clothing',img:'cat-clothing.svg',en:'Idol Clothing',hi:'देव वस्त्र',subs:[
  {id:'laddu',en:'Laddu Gopal Dresses',hi:'लड्डू गोपाल पोशाक'},{id:'bal',en:'Bal Gopal Poshaks',hi:'बाल गोपाल पोशाक'},{id:'ganesh',en:'Ganesh Ji Clothes',hi:'गणेश जी के वस्त्र'},{id:'radha',en:'Radha Krishna Dresses',hi:'राधा कृष्ण पोशाक'},{id:'shiv',en:'Shiv Ji Clothes',hi:'शिव जी के वस्त्र'},{id:'otherc',en:'Other Deity Clothing',hi:'अन्य देव वस्त्र'}]},

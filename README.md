@@ -16,7 +16,6 @@ Open `index.html` in a browser, or run `python3 -m http.server 8000` and visit h
 ## Where to edit
 - `js/data.js`: products, categories, deities, festivals, config (WhatsApp, Instagram, Facebook, shipping fee).
 - `js/i18n.js`: every English and Hindi text. Add new keys to both languages.
-- `window.HERO_ORBIT` in `js/data.js`: add or remove hero items and adjust their angle, scale, speed, tilt, glow and optional link. Use matching speeds to retain even spacing; add labels in both languages in `js/i18n.js`. Set `hideMobile` for items hidden below 640px.
 - `assets/img/`: product images. Replace the sample SVGs with your photos (keep the file names or change `img` in `data.js`). Use JPG/WebP, about 1000×1000, under 150 KB.
 - `css/style.css`: colours are CSS variables at the top.
 
