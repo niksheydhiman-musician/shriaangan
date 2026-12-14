@@ -2,7 +2,6 @@
 window.T={en:{
 home:'Home',shop:'Shop',nav_cl:'Thakurji & Idol Clothes',nav_sh:'Shringar & Accessories',nav_pu:'Puja Essentials',about:'About Us',contact:'Contact',search:'Search',account:'Account',wishlist:'Wishlist',cart:'Shopping bag',menu:'Menu',
 h_title:'Adorn Your Devotion. Illuminate Your Home.',h_sub:'Idol clothing, shringar and everyday puja essentials for your home mandir, all in one place.',start:'Start Shopping',explore:'Explore Collections',diya_alt:'A lit brass diya',
-orbit_poshak:'Peacock Poshak',orbit_mukut:'Mukut',orbit_haar:'Haar',orbit_kundal:'Kundal',
 cat_h:'Find Everything for Your Divine Space',shop_col:'Shop Collection',prev:'Previous',next:'Next',
 feat_h:'Chosen with Devotion',viewall:'View All',demo:'Sample products and prices, shown for demonstration until real inventory is added.',
 dei_h:'Shop by Deity',why_h:'Why SHRIAANGAN?',
@@ -27,7 +26,6 @@ nf_t:'Page not found',nf_b:'This page does not exist.',home_t:'SHRIAANGAN | Idol
 },hi:{
 home:'मुखपृष्ठ',shop:'खरीदारी',nav_cl:'ठाकुर जी एवं देव वस्त्र',nav_sh:'श्रृंगार एवं सामग्री',nav_pu:'पूजा सामग्री',about:'हमारे बारे में',contact:'संपर्क करें',search:'खोजें',account:'खाता',wishlist:'पसंदीदा',cart:'शॉपिंग बैग',menu:'मेनू',
 h_title:'श्रद्धा सजाइए, घर रोशन कीजिए।',h_sub:'आपके घर के मंदिर के लिए देव वस्त्र, श्रृंगार और नित्य पूजा की सामग्री, सब एक ही जगह।',start:'खरीदारी शुरू करें',explore:'संग्रह देखें',diya_alt:'जलता हुआ पीतल का दीपक',
-orbit_poshak:'पीकॉक पोशाक',orbit_mukut:'मुकुट',orbit_haar:'हार',orbit_kundal:'कुंडल',
 cat_h:'आपके मंदिर के लिए विशेष संग्रह',shop_col:'संग्रह देखें',prev:'पिछला',next:'अगला',
 feat_h:'भक्ति के साथ चुना गया',viewall:'सभी देखें',demo:'ये नमूना उत्पाद और कीमतें हैं, असली स्टॉक जुड़ने तक केवल दिखाने के लिए।',
 dei_h:'देवता के अनुसार खरीदें',why_h:'श्री आँगन क्यों?',
