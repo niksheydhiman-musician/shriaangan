@@ -2,7 +2,7 @@
 window.T={en:{
 home:'Home',shop:'Shop',nav_cl:'Thakurji & Idol Clothes',nav_sh:'Shringar & Accessories',nav_pu:'Puja Essentials',about:'About Us',contact:'Contact',search:'Search',account:'Account',wishlist:'Wishlist',cart:'Shopping bag',menu:'Menu',
 h_title:'Adorn Your Devotion. Illuminate Your Home.',h_sub:'Idol clothing, shringar and everyday puja essentials for your home mandir, all in one place.',start:'Start Shopping',explore:'Explore Collections',diya_alt:'A lit brass diya',
-cat_h:'Find Everything for Your Divine Space',shop_col:'Shop Collection',prev:'Previous',next:'Next',
+cat_h:'Find Everything for Your Divine Space',shop_col:'Shop Collection',prev:'Previous',next:'Next',photo_missing:'Photo not available',
 feat_h:'Chosen with Devotion',viewall:'View All',demo:'Sample products and prices, shown for demonstration until real inventory is added.',
 dei_h:'Shop by Deity',why_h:'Why SHRIAANGAN?',
 w1:'Thoughtfully selected collections',w1d:'Clothing, shringar and puja items in one catalogue.',w2:'Everything for your home mandir',w2d:'From idol dresses to havan samagri.',w3:'Traditional products, convenient shopping',w3d:'Browse by category or by deity.',w4:'Collections for every deity',w4d:'Krishna, Ganesh, Shiv, Durga, Ram Darbar, Hanuman and more.',w5:'Easy online shopping',w5d:'Simple filters, a clear cart and a short checkout.',
@@ -26,7 +26,7 @@ nf_t:'Page not found',nf_b:'This page does not exist.',home_t:'SHRIAANGAN | Idol
 },hi:{
 home:'मुखपृष्ठ',shop:'खरीदारी',nav_cl:'ठाकुर जी एवं देव वस्त्र',nav_sh:'श्रृंगार एवं सामग्री',nav_pu:'पूजा सामग्री',about:'हमारे बारे में',contact:'संपर्क करें',search:'खोजें',account:'खाता',wishlist:'पसंदीदा',cart:'शॉपिंग बैग',menu:'मेनू',
 h_title:'श्रद्धा सजाइए, घर रोशन कीजिए।',h_sub:'आपके घर के मंदिर के लिए देव वस्त्र, श्रृंगार और नित्य पूजा की सामग्री, सब एक ही जगह।',start:'खरीदारी शुरू करें',explore:'संग्रह देखें',diya_alt:'जलता हुआ पीतल का दीपक',
-cat_h:'आपके मंदिर के लिए विशेष संग्रह',shop_col:'संग्रह देखें',prev:'पिछला',next:'अगला',
+cat_h:'आपके मंदिर के लिए विशेष संग्रह',shop_col:'संग्रह देखें',prev:'पिछला',next:'अगला',photo_missing:'फ़ोटो उपलब्ध नहीं है',
 feat_h:'भक्ति के साथ चुना गया',viewall:'सभी देखें',demo:'ये नमूना उत्पाद और कीमतें हैं, असली स्टॉक जुड़ने तक केवल दिखाने के लिए।',
 dei_h:'देवता के अनुसार खरीदें',why_h:'श्री आँगन क्यों?',
 w1:'सोच-समझकर चुने गए संग्रह',w1d:'वस्त्र, श्रृंगार और पूजा सामग्री एक ही सूची में।',w2:'घर के मंदिर की हर ज़रूरत',w2d:'देव वस्त्र से लेकर हवन सामग्री तक।',w3:'पारंपरिक सामान, आसान खरीदारी',w3d:'श्रेणी या देवता के अनुसार चुनें।',w4:'हर देवता के लिए संग्रह',w4d:'कृष्ण, गणेश, शिव, दुर्गा, राम दरबार, हनुमान और अन्य।',w5:'आसान ऑनलाइन खरीदारी',w5d:'सरल फ़िल्टर, साफ़ कार्ट और छोटा चेकआउट।',
