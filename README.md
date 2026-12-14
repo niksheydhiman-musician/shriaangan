@@ -16,7 +16,7 @@ Open `index.html` in a browser, or run `python3 -m http.server 8000` and visit h
 ## Where to edit
 - `js/data.js`: products, categories, deities, festivals, config (WhatsApp, Instagram, Facebook, shipping fee).
 - `js/i18n.js`: every English and Hindi text. Add new keys to both languages.
-- `assets/img/`: product images. Replace the sample SVGs with your photos (keep the file names or change `img` in `data.js`). Use JPG/WebP, about 1000×1000, under 150 KB.
+- `assets/img/`: product images. Add appropriately licensed square WebP photos (about 1000×1000, under 150 KB), set the matching `img` and descriptive `alt: {en: '...', hi: '...'}` in `js/data.js`, and record their sources and licences in `CREDITS.md`. A null `img` displays a neutral fallback.
 - `css/style.css`: colours are CSS variables at the top.
 
 ## Not active yet (needs a backend)
